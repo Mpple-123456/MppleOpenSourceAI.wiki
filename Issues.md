@@ -1,5 +1,6 @@
 # Issues 索引
 
-自动同步自 [Mpple-123456/MppleOpenSourceAI](https://github.com/Mpple-123456/MppleOpenSourceAI/issues)，共 1 条。
+自动同步自 [Mpple-123456/MppleOpenSourceAI](https://github.com/Mpple-123456/MppleOpenSourceAI/issues)，共 2 条。
 
+- [#3 Problem](Issues/00003-Problem.md)（开放）
 - [#2 Bugs](Issues/00002-Bugs.md)（开放）
