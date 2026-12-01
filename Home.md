@@ -19,14 +19,15 @@ Mpple-Code 是一套代码模型训练流水线，包含数据生成、压缩、
 
 | 状态 | 数量 |
 |---|---:|
-| 开放 | 3 |
+| 开放 | 4 |
 | 已关闭 | 0 |
-| 合计 | 3 |
+| 合计 | 4 |
 
 ## 最近 Issue
 
 | 编号 | 标题 | 状态 | 标签 | 更新 |
 |---:|---|---|---|---|
+| #5 | [Exchange](Issues/00005-Exchange.md) | 开放 | — | 2026-12-01 |
 | #4 | [Advice](Issues/00004-Advice.md) | 开放 | enhancement | 2026-12-01 |
 | #3 | [Problem](Issues/00003-Problem.md) | 开放 | question | 2026-12-01 |
 | #2 | [Bugs](Issues/00002-Bugs.md) | 开放 | bug | 2026-12-01 |
